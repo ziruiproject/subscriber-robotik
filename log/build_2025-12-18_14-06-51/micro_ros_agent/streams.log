@@ -1,0 +1,113 @@
+[0.077s] Invoking command in '/home/rosdev/ros2_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/rosdev/ros2_ws/install/micro_ros_msgs:/home/rosdev/ros2_ws/install/micro_ros_setup:/home/rosdev/ros2_ws/install/micro_ros_agent:/opt/ros/humble LD_LIBRARY_PATH=/home/rosdev/ros2_ws/install/micro_ros_msgs/lib:/home/rosdev/ros2_ws/install/micro_ros_agent/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/rosdev/ros2_ws/src/uros/micro-ROS-Agent/micro_ros_agent -DCMAKE_INSTALL_PREFIX=/home/rosdev/ros2_ws/install/micro_ros_agent
+[0.355s] -- The C compiler identification is GNU 11.4.0
+[0.388s] -- Detecting C compiler ABI info
+[0.750s] -- Detecting C compiler ABI info - done
+[0.763s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.768s] -- Detecting C compile features
+[0.770s] -- Detecting C compile features - done
+[1.305s] -- The CXX compiler identification is GNU 11.4.0
+[1.350s] -- Detecting CXX compiler ABI info
+[1.758s] -- Detecting CXX compiler ABI info - done
+[1.795s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.795s] -- Detecting CXX compile features
+[1.796s] -- Detecting CXX compile features - done
+[1.949s] -- Configuring done
+[1.975s] -- Generating done
+[1.985s] -- Build files have been written to: /home/rosdev/ros2_ws/build/micro_ros_agent
+[2.048s] Invoked command in '/home/rosdev/ros2_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/rosdev/ros2_ws/install/micro_ros_msgs:/home/rosdev/ros2_ws/install/micro_ros_setup:/home/rosdev/ros2_ws/install/micro_ros_agent:/opt/ros/humble LD_LIBRARY_PATH=/home/rosdev/ros2_ws/install/micro_ros_msgs/lib:/home/rosdev/ros2_ws/install/micro_ros_agent/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/rosdev/ros2_ws/src/uros/micro-ROS-Agent/micro_ros_agent -DCMAKE_INSTALL_PREFIX=/home/rosdev/ros2_ws/install/micro_ros_agent
+[2.070s] Invoking command in '/home/rosdev/ros2_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/rosdev/ros2_ws/install/micro_ros_msgs:/home/rosdev/ros2_ws/install/micro_ros_setup:/home/rosdev/ros2_ws/install/micro_ros_agent:/opt/ros/humble LD_LIBRARY_PATH=/home/rosdev/ros2_ws/install/micro_ros_msgs/lib:/home/rosdev/ros2_ws/install/micro_ros_agent/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/rosdev/ros2_ws/build/micro_ros_agent -- -j8 -l8
+[2.365s] [  6%] [34m[1mCreating directories for 'xrceagent'[0m
+[2.745s] [ 12%] [34m[1mPerforming download step (git clone) for 'xrceagent'[0m
+[2.888s] Cloning into 'xrceagent'...
+[7.203s] HEAD is now at 57d0862 Release v2.4.2
+[7.571s] [ 18%] [34m[1mPerforming update step for 'xrceagent'[0m
+[7.842s] [ 25%] [34m[1mNo patch step for 'xrceagent'[0m
+[8.142s] [ 31%] [34m[1mPerforming configure step for 'xrceagent'[0m
+[8.216s] loading initial cache file /home/rosdev/ros2_ws/build/micro_ros_agent/agent/tmp/xrceagent-cache-.cmake
+[8.578s] -- The C compiler identification is GNU 11.4.0
+[8.641s] -- Detecting C compiler ABI info
+[9.312s] -- Detecting C compiler ABI info - done
+[9.326s] -- Check for working C compiler: /usr/bin/cc - skipped
+[9.346s] -- Detecting C compile features
+[9.347s] -- Detecting C compile features - done
+[9.925s] -- The CXX compiler identification is GNU 11.4.0
+[10.090s] -- Detecting CXX compiler ABI info
+[10.810s] -- Detecting CXX compiler ABI info - done
+[10.890s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[10.891s] -- Detecting CXX compile features
+[10.891s] -- Detecting CXX compile features - done
+[10.891s] -- Looking for pthread.h
+[11.274s] -- Looking for pthread.h - found
+[11.276s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[11.888s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[11.895s] -- Found Threads: TRUE  
+[11.969s] -- Configuring done
+[11.985s] -- Generating done
+[11.985s] -- Build files have been written to: /home/rosdev/ros2_ws/build/micro_ros_agent/agent/src/xrceagent-build
+[12.114s] [ 37%] [34m[1mPerforming build step for 'xrceagent'[0m
+[12.301s] [ 12%] [34m[1mCreating directories for 'uagent'[0m
+[12.678s] [ 25%] [34m[1mNo download step for 'uagent'[0m
+[12.861s] [ 37%] [34m[1mNo update step for 'uagent'[0m
+[12.993s] [ 50%] [34m[1mNo patch step for 'uagent'[0m
+[13.090s] [ 62%] [34m[1mPerforming configure step for 'uagent'[0m
+[13.111s] loading initial cache file /home/rosdev/ros2_ws/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/tmp/uagent-cache-.cmake
+[13.132s] -- Setting build type to 'Release' as none was specified.
+[13.192s] [33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):
+[13.193s]   The package name passed to `find_package_handle_standard_args` (tinyxml2)
+[13.193s]   does not match the name of the calling package (TinyXML2).  This can lead
+[13.193s]   to problems in calling code that expects `find_package` result variables
+[13.195s]   (e.g., `_FOUND`) to follow a certain pattern.
+[13.196s] Call Stack (most recent call first):
+[13.196s]   cmake/modules/FindTinyXML2.cmake:40 (find_package_handle_standard_args)
+[13.196s]   /opt/ros/humble/share/fastrtps/cmake/fastrtps-config.cmake:51 (find_package)
+[13.196s]   CMakeLists.txt:153 (find_package)
+[13.199s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[13.200s] [0m
+[13.200s] -- Found tinyxml2: /usr/lib/x86_64-linux-gnu/libtinyxml2.so  
+[13.491s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[13.532s] -- Configuring done
+[13.551s] -- Generating done
+[13.554s] -- Build files have been written to: /home/rosdev/ros2_ws/build/micro_ros_agent/agent/src/xrceagent-build
+[13.615s] [ 75%] [34m[1mPerforming build step for 'uagent'[0m
+[13.856s] [  2%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o[0m
+[34.650s] [  4%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o[0m
+[41.067s] [  7%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o[0m
+[47.478s] [  9%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o[0m
+[66.316s] [ 11%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o[0m
+[83.397s] [ 14%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o[0m
+[102.961s] [ 16%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o[0m
+[120.585s] [ 19%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o[0m
+[123.614s] [ 21%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o[0m
+[148.834s] [ 23%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o[0m
+[151.222s] [ 26%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o[0m
+[153.725s] [ 28%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o[0m
+[170.569s] [ 30%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o[0m
+[186.266s] [ 33%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o[0m
+[194.375s] [ 35%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o[0m
+[223.682s] [ 38%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o[0m
+[225.047s] [ 40%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o[0m
+[244.046s] [ 42%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o[0m
+[265.770s] [ 45%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o[0m
+[285.523s] [ 47%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o[0m
+[310.055s] [ 50%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o[0m
+[334.455s] [ 52%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o[0m
+[352.936s] [ 54%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o[0m
+[369.806s] [ 57%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o[0m
+[389.288s] [ 59%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o[0m
+[407.094s] [ 61%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o[0m
+[423.558s] [ 64%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o[0m
+[442.412s] [ 66%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o[0m
+[460.517s] [ 69%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o[0m
+[463.898s] [ 71%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o[0m
+[471.838s] [ 73%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o[0m
+[484.219s] [ 76%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o[0m
+[486.124s] gmake[8]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:594: CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o] Interrupt
+[486.129s] gmake[7]: *** [CMakeFiles/Makefile2:83: CMakeFiles/microxrcedds_agent.dir/all] Interrupt
+[486.130s] gmake[6]: *** [Makefile:136: all] Interrupt
+[486.133s] gmake[5]: *** [CMakeFiles/uagent.dir/build.make:86: uagent-prefix/src/uagent-stamp/uagent-build] Interrupt
+[486.134s] gmake[4]: *** [CMakeFiles/Makefile2:83: CMakeFiles/uagent.dir/all] Interrupt
+[486.179s] gmake[3]: *** [Makefile:91: all] Interrupt
+[486.179s] gmake[2]: *** [CMakeFiles/xrceagent.dir/build.make:86: agent/src/xrceagent-stamp/xrceagent-build] Interrupt
+[486.184s] gmake[1]: *** [CMakeFiles/Makefile2:85: CMakeFiles/xrceagent.dir/all] Interrupt
+[486.184s] gmake: *** [Makefile:91: all] Interrupt
+[486.194s] Invoked command in '/home/rosdev/ros2_ws/build/micro_ros_agent' returned '-2': CMAKE_PREFIX_PATH=/home/rosdev/ros2_ws/install/micro_ros_msgs:/home/rosdev/ros2_ws/install/micro_ros_setup:/home/rosdev/ros2_ws/install/micro_ros_agent:/opt/ros/humble LD_LIBRARY_PATH=/home/rosdev/ros2_ws/install/micro_ros_msgs/lib:/home/rosdev/ros2_ws/install/micro_ros_agent/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/rosdev/ros2_ws/build/micro_ros_agent -- -j8 -l8
